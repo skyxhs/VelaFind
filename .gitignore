@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Build outputs
+.build/
+VelaFind.app/
+dist/
+*.dmg
+*.zip
+
+# Local data and logs
+*.db
+*.db.tmp
+*.db-wal
+*.db-shm
+*.log
+_eng_probe_*/
+_eng_rename_*
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
