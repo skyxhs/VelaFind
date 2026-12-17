@@ -1,10 +1,15 @@
 # VelaFind
 
+[![CI](https://github.com/skyxhs/VelaFind/actions/workflows/ci.yml/badge.svg)](https://github.com/skyxhs/VelaFind/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/skyxhs/VelaFind)](https://github.com/skyxhs/VelaFind/releases/latest)
+
 **VelaFind** 是一个面向 macOS 的原生即时文件搜索工具：Swift + AppKit，纯内存索引，无第三方依赖。设计理念参考 Windows 上的 Everything，但针对 macOS 的权限模型、FSEvents 与文件系统习惯重新实现，并使用原创名称与图标。
 
 ![VelaFind 界面](assets/screenshot.png)
 
-构建：`./build.sh`；运行：`open VelaFind.app`。
+## 安装
+
+- **直接下载**：到 [Releases](https://github.com/skyxhs/VelaFind/releases/latest) 下载 `VelaFind-*-macOS-arm64.zip`（macOS 13+，Apple Silicon），解压后把 `VelaFind.app` 拖进「应用程序」，首次打开右键 → 打开（ad-hoc 签名、未公证）。
+- **从源码构建**：`./build.sh`；运行：`open VelaFind.app`。
 源码：`src/main.swift`（界面/搜索语法/文件操作）、`src/IndexEngine.swift`（内存索引、快照、并行扫描、增量更新、求值器）。
 
 ## 功能
